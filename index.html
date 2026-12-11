@@ -222,7 +222,7 @@ footer{background:var(--black);color:var(--gold);text-align:center;font:500 10px
 .bwlogo img{height:26px;width:auto;display:block}
 .bwlogo small{font:600 8.5px Montserrat;letter-spacing:4.5px;color:var(--gold);padding-left:4.5px}
 @media (max-width:640px){.bwlogo img{height:20px}.bwlogo small{font-size:7.5px;letter-spacing:3.5px}}
-</style>
+.slide.on{animation:sfade .6s ease}@keyframes sfade{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}.slides{touch-action:pan-y}</style>
 </head>
 <body>
 <header id="hdr"><div class="wrap hrow">
@@ -353,7 +353,7 @@ function renderHome(){
   ${row('nw',ITEMS.filter(i=>i.nw))}${row('sp',ITEMS.filter(i=>i.sp!=null))}${row('shirts',ITEMS.filter(i=>i.cat==='shirts'))}
   <main></main></div>`;
   if($('#openDraft'))$('#openDraft').onclick=()=>{cart={...DRAFT.cart};save();renderCart();$('#drawer').classList.add('open')};
-  slideI=0;showSlide(0);slideT=setInterval(()=>showSlide(slideI+1),6500);
+  slideI=0;showSlide(0);slideT=setInterval(()=>showSlide(slideI+1),5000);
 }
 function showSlide(n){const s=document.querySelectorAll('.slide');if(!s.length)return;slideI=(n+s.length)%s.length;s.forEach((x,k)=>x.classList.toggle('on',k===slideI));document.querySelectorAll('[data-slide]').forEach((b,k)=>b.setAttribute('aria-current',k===slideI))}
 function listTitle(){return VIEW==='search'?t('resFor')+' “'+F.q+'”':t(VIEW)}
@@ -380,7 +380,7 @@ $('#hq').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();e
 document.addEventListener('click',e=>{
   const el=e.target.closest('[data-go],[data-slide],[data-open],[data-close],[data-mclose],[data-rm],[data-zi],[data-zd]');if(!el)return;const d=el.dataset;
   if(d.go){$('#hq').value='';$('#modal').classList.remove('open');$('#drawer').classList.remove('open');go(d.go)}
-  else if(d.slide){showSlide(+d.slide);clearInterval(slideT)}
+  else if(d.slide){showSlide(+d.slide);clearInterval(slideT);slideT=setInterval(()=>showSlide(slideI+1),6500)}
   else if(d.open)openItem(BY[d.open]);
   else if(d.close!==undefined)$('#drawer').classList.remove('open');
   else if(d.mclose!==undefined)$('#modal').classList.remove('open');
@@ -486,6 +486,9 @@ function renderAccount(){
   if($('#openDraft2'))$('#openDraft2').onclick=()=>{cart={...DRAFT.cart};save();renderCart();$('#drawer').classList.add('open')};
 }
 load();
+
+(function(){let x0=null,y0=null;document.addEventListener('touchstart',e=>{const s=e.target.closest('.slides');if(!s)return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){showSlide(slideI+(dx<0?1:-1));clearInterval(slideT);slideT=setInterval(()=>showSlide(slideI+1),6500)}},{passive:true})})();
 </script>
 </body>
 </html>
