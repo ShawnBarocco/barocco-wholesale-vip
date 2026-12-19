@@ -213,6 +213,10 @@ footer{background:var(--black);color:var(--gold);text-align:center;font:500 10px
 .szc{display:inline-flex;flex-direction:column;align-items:center;min-width:34px;border:1px solid var(--line);border-radius:6px;padding:2px 4px;font:600 10.5px Montserrat;line-height:1.15}
 .szc small{font:500 9px Montserrat;color:var(--mute)}
 .szc.on{border-color:var(--gold);background:var(--cream)}
+.rs{margin-top:6px;font:600 10px Montserrat;letter-spacing:.6px;color:var(--dgold);text-transform:uppercase}
+.rsz{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.rsz span{border:1px dashed var(--line);border-radius:6px;padding:2px 6px;font:600 10.5px Montserrat;color:var(--mute)}
+.rsz small{font:500 9px Montserrat}
 .zgrid{display:flex;flex-direction:column;gap:6px;max-height:42vh;overflow:auto}
 .zrow{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:4px 0}
 .zrow b{font:600 13px Montserrat}
@@ -253,7 +257,7 @@ prepaidNote:'Your account is prepaid. Choose how you want to pay: card, Zelle or
 place:'Place order',sending:'Sending…',need:'Please add the contact name and phone.',needAddr:'Please complete the ship-to address.',minErr:'{s} is on special: add at least {n} pieces of this color (any sizes).',
 saveDraft:'Save as draft',draftSaved:'Draft saved. Come back any time from any device.',draftT:'Your saved draft',draftOpen:'Open my draft',draftNone:'No saved draft.',draftFrom:'Saved',
 thanks:'Thank you, your order was placed',orderNo:'Order number',doneNote:'Your order is in. We will confirm and send your invoice.',cardNote:'We will send you a secure card payment link with your invoice.',manualNote:'Please call us for the payment details. Your order ships once payment is received.',again:'Back to the catalog',
-bad:'This link is not valid or has expired. Please contact us for a new link.',noImg:'PHOTO COMING SOON',
+bad:'This link is not valid or has expired. Please contact us for a new link.',noImg:'PHOTO COMING SOON',rsTag:'Restock arriving ~{d}',rsSoon:'Restock arriving soon',rsSizes:'Arriving sizes (view only, not orderable yet)',soonT:'Coming soon',soonN:'On the way from our warehouse. View only: you can order it once it lands.',view:'View',
 loginT:'Verify it\'s you',loginS:'For your security we send a 6-digit code by WhatsApp to the phone on your account',sendCode:'Send code by WhatsApp',codeSent:'Code sent to',enterCode:'Enter the 6-digit code',verify:'Verify',resend:'Send a new code',byEmail:'Email me the code instead',bySms:'Text me the code instead',noPhone:'This link has no phone on file yet. Please contact your sales rep.',
 b1k:'VIP wholesale',b1h:'Your private <i>Barocco</i> showroom',b1p:'Live stock from our Los Angeles warehouse, your own prices, order by size, any time.',b1c:'Shop new arrivals',b2k:'Specials',b2h:'Up to 50% off <i>wholesale</i>',b2p:'Broken-size specials, priced for you. Minimum 3 pieces per color.',b2c:'Shop specials',b3k:'Essentials',b3h:'Shirts that <i>sell</i>',b3p:'Our best-selling dress and party shirts, ready to ship.',b3c:'Shop shirts',
 strip:['Live LA stock','Order by size','UPS to US & Mexico','Your own prices'],shopBy:'Shop by category',welcome:'Welcome',yourAcct:'Your wholesale account',prepaidL:'Prepaid',termsL:'Terms',noRes:'No styles found. Try a style number, name or color.',resFor:'Results for',
@@ -266,14 +270,14 @@ prepaidNote:'Su cuenta es de pago por adelantado. Elija cómo pagar: tarjeta, Ze
 place:'Hacer pedido',sending:'Enviando…',need:'Por favor escriba el nombre y teléfono de contacto.',needAddr:'Por favor complete la dirección de envío.',minErr:'{s} está en oferta: agregue al menos {n} piezas de este color (cualquier talla).',
 saveDraft:'Guardar borrador',draftSaved:'Borrador guardado. Regrese cuando quiera, desde cualquier dispositivo.',draftT:'Su borrador guardado',draftOpen:'Abrir mi borrador',draftNone:'No hay borrador guardado.',draftFrom:'Guardado',
 thanks:'Gracias, su pedido fue recibido',orderNo:'Número de pedido',doneNote:'Su pedido está registrado. Le confirmaremos y enviaremos su factura.',cardNote:'Le enviaremos un enlace seguro de pago con tarjeta junto con su factura.',manualNote:'Llámenos para los datos de pago. Su pedido sale en cuanto recibamos el pago.',again:'Volver al catálogo',
-bad:'Este enlace no es válido o ya venció. Contáctenos para un enlace nuevo.',noImg:'FOTO PRÓXIMAMENTE',
+bad:'Este enlace no es válido o ya venció. Contáctenos para un enlace nuevo.',noImg:'FOTO PRÓXIMAMENTE',rsTag:'Reabasto llega ~{d}',rsSoon:'Reabasto llega pronto',rsSizes:'Tallas en camino (solo para ver, aún no se pueden pedir)',soonT:'Próximamente',soonN:'En camino desde nuestro almacén. Solo para ver: podrá pedirlo cuando llegue.',view:'Ver',
 loginT:'Verifique su identidad',loginS:'Por su seguridad le enviamos un código de 6 dígitos por WhatsApp al teléfono de su cuenta',sendCode:'Enviar código por WhatsApp',codeSent:'Código enviado a',enterCode:'Escriba el código de 6 dígitos',verify:'Verificar',resend:'Enviar un código nuevo',byEmail:'Enviarme el código por correo',bySms:'Enviarme el código por mensaje de texto',noPhone:'Este enlace aún no tiene teléfono registrado. Contacte a su vendedor.',
 b1k:'Mayoreo VIP',b1h:'Su showroom privado <i>Barocco</i>',b1p:'Inventario en vivo de Los Ángeles, sus propios precios, pida por talla a cualquier hora.',b1c:'Ver novedades',b2k:'Ofertas',b2h:'Hasta 50% menos del <i>mayoreo</i>',b2p:'Ofertas de tallas sueltas, con su precio. Mínimo 3 piezas por color.',b2c:'Ver ofertas',b3k:'Esenciales',b3h:'Camisas que <i>se venden</i>',b3p:'Nuestras camisas de vestir y fiesta más vendidas, listas para enviar.',b3c:'Ver camisas',
 strip:['Inventario en vivo','Pida por talla','UPS a EE.UU. y México','Sus propios precios'],shopBy:'Comprar por categoría',welcome:'Bienvenido',yourAcct:'Su cuenta de mayoreo',prepaidL:'Prepago',termsL:'Crédito',noRes:'No encontramos estilos. Pruebe un número de estilo, nombre o color.',resFor:'Resultados para',
 aCo:'Empresa',aNo:'No. de cuenta',aContact:'Contacto',aEmail:'Correo',aPhone:'Teléfono',aWa:'Acceso por WhatsApp',aTerms:'Pago',aShip:'Enviar a',aBill:'Facturar a',aNoShip:'Aún no hay dirección de envío.',aNoBill:'Aún no hay dirección de facturación.',aShipNote:'Los pedidos se envían aquí a menos que escriba otra dirección al hacer el pedido.',aOrders:'Sus pedidos',aNoOrders:'Aún no hay pedidos.',aChange:'¿Necesita cambiar sus datos o dirección? Contacte a su vendedor.',oNo:'Pedido',oDate:'Fecha',oItems:'Piezas',oStatus:'Estado',oTotal:'Total',oBal:'Saldo',mx:'Precios incluyen el +10% de México.'}};
 let lang=(()=>{try{return localStorage.getItem('bw_lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){return 'en'}})();
 const t=k=>L[lang][k]??L.en[k]??k;
-let ITEMS=[],BY={},CUSTOMER='',PREPAID=true,MX=false,FEE=3,SHIP0={},ACCT={},ORDERS=[],cart={},shown=48,VIEW='home',RATES=null,SHIPSEL='',PAYM='terms',DRAFT=null,slideI=0,slideT=null;
+let SOON=[],ITEMS=[],BY={},CUSTOMER='',PREPAID=true,MX=false,FEE=3,SHIP0={},ACCT={},ORDERS=[],cart={},shown=48,VIEW='home',RATES=null,SHIPSEL='',PAYM='terms',DRAFT=null,slideI=0,slideT=null;
 const F={sort:'new',q:''};
 const CK='bw_cart_'+T.slice(0,12),SK='bw_ses_'+T.slice(0,12);
 let SES=(()=>{try{return localStorage.getItem(SK)||''}catch(e){return ''}})();
@@ -286,6 +290,14 @@ const post=async b=>{const r=await fetch(API,{method:'POST',headers:{'content-ty
 const key=(st,c,s)=>st+'|'+c+'|'+s;
 const ik=i=>i.st+'|'+i.c;
 const price=i=>i.sp??i.p;
+// restock dates (Part 110): only shipped, unreceived transfers within 30 days; the server drops them once received or 3 days past the date
+const fmtD=d=>new Date(d+'T12:00:00').toLocaleDateString(lang==='es'?'es-MX':'en-US',{month:'short',day:'numeric'});
+const rsText=i=>{if(!i.re)return '';const late=new Date(i.re+'T23:59:59')<new Date();return late?t('rsSoon'):t('rsTag').replace('{d}',fmtD(i.re))};
+const rsSizes=i=>i.re&&(i.rs||[]).length?`<label style="margin-top:10px">${esc(t('rsSizes'))}</label><div class="rs">${esc(rsText(i))}</div><div class="rsz">${i.rs.map(z=>`<span>${esc(z.s)} <small>x${esc(z.q)}${z.d&&z.d!==i.re?' - '+esc(fmtD(z.d)):''}</small></span>`).join('')}</div>`:'';
+function soonCard(i){return `<div class="card"><div class="ph" data-open="${esc(ik(i))}">${i.i?`<img loading="lazy" src="${esc(img(i.i))}" alt="${esc(i.n)}">`:`<span class="none">${esc(t('noImg'))}</span>`}</div>
+  <div class="info"><span class="brand">${esc(i.st)} · ${esc(i.cd||i.c)}</span><span class="name" data-open="${esc(ik(i))}">${esc(i.n||i.st)}</span><div class="price"><b>${money(i.p)}</b></div><div class="rs">${esc(rsText(i))}</div>
+  <button class="btn" data-open="${esc(ik(i))}" style="margin-top:8px">${esc(t('view'))}</button></div></div>`}
+const soonSec=()=>SOON.length?`<section class="sec"><div class="sech"><h3>${esc(t('soonT'))}</h3></div><div class="row">${SOON.map(soonCard).join('')}</div></section>`:'';
 const setHH=()=>document.documentElement.style.setProperty('--hh',$('#hdr').offsetHeight+'px');
 // categories
 const CAT={shirts:/^(LSSHIRT|SSSHIRT)$/,polos:/^POLOS?$/,tees:/^(TSHIRT|LSTEE)$/,jeans:/^(JEANS|JEANJKT)$/,pants:/^PANTS$/,jackets:/^JACKETS$/,suits:/^(BLAZER|SUIT|VEST)$/,sweaters:/^(SWEATER|TURTLE)$/,sets:/^(SETS|JOGSET)$/,shorts:/^SHORTS$/,acc:/^(TIE|BELT|SHOES|HATS)$/};
@@ -310,6 +322,7 @@ async function load(){
   try{const r=await fetch(API+'?t='+T+'&s='+encodeURIComponent(SES));const j=await r.json();if(j.need_login){if(j.lang&&!localStorage.getItem('bw_lang')){lang=j.lang;applyLang()}return showLogin(j)}if(!j.ok)throw new Error(j.error);
     ITEMS=j.items;CUSTOMER=j.customer||'';PREPAID=j.prepaid!==false;MX=!!j.mx;FEE=Number(j.fee_pct??3);SHIP0=j.ship||{};ACCT=j.acct||{};ORDERS=j.orders||[];PAYM=PREPAID?'card':'terms';
     ITEMS.forEach(i=>{i.cat=catOf(i);BY[ik(i)]=i;i.sz={};(i.z||[]).forEach(z=>i.sz[z.s]=z)});
+    SOON=(j.soon||[]).filter(i=>i.re&&i.i);SOON.forEach(i=>{i.sz={};if(!BY[ik(i)])BY[ik(i)]=i});
     for(const k of Object.keys(cart)){const [st,c,s]=k.split('|');if(!BY[st+'|'+c]||!BY[st+'|'+c].sz[s])delete cart[k]}
     try{localStorage.setItem(CK,JSON.stringify(cart))}catch(e){}
     try{const d=await post({a:'draft',t:T,s:SES});if(d.ok){DRAFT=d;if(!Object.keys(cart).length&&d.cart&&Object.keys(d.cart).length){cart=d.cart;try{localStorage.setItem(CK,JSON.stringify(cart))}catch(e){}}}}catch(e){}
@@ -350,7 +363,7 @@ function renderHome(){
   ${CUSTOMER?`<div class="welcome"><div><span class="kick">${esc(t('yourAcct'))}</span><br><b>${esc(t('welcome'))}, ${esc(CUSTOMER)}</b></div><span class="terms">${esc(PREPAID?t('prepaidL'):t('termsL')+(ACCT.terms?' · '+ACCT.terms:''))}${MX?' · MX':''}</span></div>`:''}
   ${DRAFT&&DRAFT.cart&&Object.keys(DRAFT.cart).length?`<div class="welcome" style="border-left-color:var(--ink)"><div><span class="kick">${esc(t('draftT'))}</span><br><b>${Object.values(DRAFT.cart).reduce((a,b)=>a+b,0)} ${esc(t('pcs'))}</b></div><button class="cta" id="openDraft">${esc(t('draftOpen'))}</button></div>`:''}
   <section class="sec"><div class="sech"><h3>${esc(t('shopBy'))}</h3></div><div class="tiles">${['shirts','polos','jeans','suits','pants','jackets','sweaters','tees'].filter(has).slice(0,8).map(tile).join('')}</div></section>
-  ${row('nw',ITEMS.filter(i=>i.nw))}${row('sp',ITEMS.filter(i=>i.sp!=null))}${row('shirts',ITEMS.filter(i=>i.cat==='shirts'))}
+  ${row('nw',ITEMS.filter(i=>i.nw))}${soonSec()}${row('sp',ITEMS.filter(i=>i.sp!=null))}${row('shirts',ITEMS.filter(i=>i.cat==='shirts'))}
   <main></main></div>`;
   if($('#openDraft'))$('#openDraft').onclick=()=>{cart={...DRAFT.cart};save();renderCart();$('#drawer').classList.add('open')};
   slideI=0;showSlide(0);slideT=setInterval(()=>showSlide(slideI+1),5000);
@@ -373,6 +386,7 @@ function card(i){
   <div class="info"><span class="brand">${esc(i.st)} · ${esc(i.cd||i.c)}</span><span class="name" data-open="${esc(ik(i))}">${esc(i.n||i.st)}</span>
   <div class="price">${i.sp!=null?`<b>${money(i.sp)}</b><s style="text-decoration:line-through">${money(i.p)}</s>`:`<b>${money(i.p)}</b>`}</div>
   <div class="szrow">${(i.z||[]).map(z=>`<span class="szc${cart[key(i.st,i.c,z.s)]?' on':''}">${esc(z.s)}<small>${z.p?'10+':z.q}</small></span>`).join('')}</div>
+  ${i.re?`<div class="rs">${esc(rsText(i))}</div>`:''}
   <button class="btn" data-open="${esc(ik(i))}" style="margin-top:8px">${n?esc(t('added'))+': '+n+' '+esc(t('pcs')):esc(t('add'))}</button></div></div>`;
 }
 let hqT;$('#hq').addEventListener('input',e=>{clearTimeout(hqT);hqT=setTimeout(()=>{const v=e.target.value.trim();if(!ITEMS.length)return;if(!v){if(VIEW==='search')go('home');return}F.q=v;if(VIEW!=='search'){VIEW='search';document.querySelectorAll('.mi').forEach(b=>b.setAttribute('aria-current',false));renderList()}else{$('.band h1').textContent=listTitle();shown=48;renderGrid()}},220)});
@@ -396,9 +410,12 @@ function openItem(i){
   <div class="mtxt"><span class="brand">${esc(i.st)} · ${esc(i.cd||i.c)}</span><h3>${esc(i.n||i.st)}</h3>
   <div class="price" style="margin:8px 0">${i.sp!=null?`<b style="font-size:28px">${money(i.sp)}</b><s style="text-decoration:line-through">${t('regular')} ${money(i.p)}</s>`:`<b style="font-size:28px">${money(i.p)}</b>`}</div>
   ${i.sp!=null?`<p class="small" style="color:#8e2a1f;font-weight:600">${esc(t('spMin').replace('{n}',Math.min(3,i.tp?3:i.tot)))}</p>`:''}
-  <label>${esc(t('sizes'))}</label><div class="zgrid">${(i.z||[]).map(z=>`<div class="zrow"><b>${esc(z.s)}</b><span class="small">${z.p?'10+':z.q} ${esc(t('inStock'))}</span><div class="qty"><button data-zd="1">−</button><input type="number" min="0" inputmode="numeric" data-z="${esc(z.s)}" value="${cart[key(i.st,i.c,z.s)]||0}"><button data-zi="1">+</button></div></div>`).join('')}</div>
-  <div class="sub2" style="margin-top:10px"><span id="mq"></span><span id="mt"></span></div><div class="err" id="merr"></div>
-  <button class="btn gold" id="madd" style="width:100%;padding:12px;margin-top:8px">${esc(t('add'))}</button></div>`;
+  ${(i.z||[]).length?'':`<p class="small">${esc(t('soonN'))}</p>`}
+  ${(i.z||[]).length?`<label>${esc(t('sizes'))}</label>`:''}<div class="zgrid">${(i.z||[]).map(z=>`<div class="zrow"><b>${esc(z.s)}</b><span class="small">${z.p?'10+':z.q} ${esc(t('inStock'))}</span><div class="qty"><button data-zd="1">−</button><input type="number" min="0" inputmode="numeric" data-z="${esc(z.s)}" value="${cart[key(i.st,i.c,z.s)]||0}"><button data-zi="1">+</button></div></div>`).join('')}</div>
+  ${rsSizes(i)}
+  ${(i.z||[]).length?`<div class="sub2" style="margin-top:10px"><span id="mq"></span><span id="mt"></span></div><div class="err" id="merr"></div>
+  <button class="btn gold" id="madd" style="width:100%;padding:12px;margin-top:8px">${esc(t('add'))}</button>`:''}</div>`;
+  if(!(i.z||[]).length){$('#modal').classList.add('open');return}
   $('#mbox').querySelectorAll('input[data-z]').forEach(x=>x.oninput=updModal);updModal();
   $('#madd').onclick=()=>{const q=modalQty();const minq=i.sp!=null?Math.min(3,i.tp?3:i.tot):0;const tot=Object.values(q).reduce((a,b)=>a+b,0);
     if(tot>0&&tot<minq){$('#merr').textContent=t('minErr').replace('{s}',i.st).replace('{n}',minq);return}
